@@ -1,6 +1,16 @@
 # 🤖 MARK XLVI (46)
 ### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 
+> **Eslatma:** bu repozitoriy [FatihMakes/Mark-XLVI](https://github.com/FatihMakes/Mark-XLVI) loyihasining shaxsiy nusxasi. Asl muallif — FatihMakes, litsenziya — CC BY-NC 4.0.
+>
+> **Sozlash:** `config/api_keys.example.json` faylini `config/api_keys.json` nomi bilan nusxalang va Gemini API kalitingizni yozing (yoki dastur birinchi ishga tushganda so'raydi). Bu fayl va `config/certs/` git'ga yuklanmaydi. Telefon orqali HTTPS ulanish uchun sertifikat yaratish:
+>
+> ```bash
+> mkdir -p config/certs
+> openssl req -x509 -newkey rsa:2048 -nodes -days 365 \
+>   -keyout config/certs/jarvis.key -out config/certs/jarvis.crt -subj "/CN=jarvis"
+> ```
+
 > 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/watch?v=BhOsnGC_sAA)**
 
 A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supporting Windows, macOS, and Linux. Built with Gemini integration for maximum stability and performance, delivering zero subscriptions and total digital autonomy.

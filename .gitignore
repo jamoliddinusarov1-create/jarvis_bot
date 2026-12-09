@@ -1,0 +1,10 @@
+# Maxfiy fayllar: hech qachon GitHub'ga yuklanmaydi
+config/api_keys.json
+config/certs/
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
