@@ -7,4 +7,5 @@ config/certs/
 __pycache__/
 *.pyc
 venv/
+env/
 .venv/
